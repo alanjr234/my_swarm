@@ -1,0 +1,5 @@
+# Source sends payload to helper (synchronous; acknowledge success)
+TransferPayload payload
+---
+bool success
+string reason

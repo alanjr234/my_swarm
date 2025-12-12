@@ -1,0 +1,29 @@
+running develop
+running egg_info
+creating mobile_robot.egg-info
+writing mobile_robot.egg-info/PKG-INFO
+writing dependency_links to mobile_robot.egg-info/dependency_links.txt
+writing entry points to mobile_robot.egg-info/entry_points.txt
+writing requirements to mobile_robot.egg-info/requires.txt
+writing top-level names to mobile_robot.egg-info/top_level.txt
+writing manifest file 'mobile_robot.egg-info/SOURCES.txt'
+reading manifest file 'mobile_robot.egg-info/SOURCES.txt'
+writing manifest file 'mobile_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/alan/Swarm-robot/install/mobile_robot/lib/python3.12/site-packages/mobile-robot.egg-link (link to .)
+Installing controller_final script to /home/alan/Swarm-robot/install/mobile_robot/lib/mobile_robot
+
+Installed /home/alan/Swarm-robot/build/mobile_robot
+running symlink_data
+creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index
+creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index
+creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index/packages
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/resource/mobile_robot -> /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index/packages
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/package.xml -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot
+creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/launch
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/launch/gazebo_model.launch.py -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/launch
+creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/model/robot.xacro -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/model/robot.gazebo -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/parameters
+symbolically linking /home/alan/Swarm-robot/build/mobile_robot/parameters/bridge_parameters.yaml -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/parameters

@@ -1,0 +1,31 @@
+[0.428s] Invoking command in '/home/alan/Swarm-robot/build/mobile_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alan/Swarm-robot/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alan/Swarm-robot/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alan/Swarm-robot/build/mobile_robot/build --no-deps symlink_data
+[0.604s] running develop
+[0.704s] running egg_info
+[0.704s] creating mobile_robot.egg-info
+[0.714s] writing mobile_robot.egg-info/PKG-INFO
+[0.714s] writing dependency_links to mobile_robot.egg-info/dependency_links.txt
+[0.714s] writing entry points to mobile_robot.egg-info/entry_points.txt
+[0.714s] writing requirements to mobile_robot.egg-info/requires.txt
+[0.715s] writing top-level names to mobile_robot.egg-info/top_level.txt
+[0.715s] writing manifest file 'mobile_robot.egg-info/SOURCES.txt'
+[0.734s] reading manifest file 'mobile_robot.egg-info/SOURCES.txt'
+[0.734s] writing manifest file 'mobile_robot.egg-info/SOURCES.txt'
+[0.745s] running build_ext
+[0.745s] Creating /home/alan/Swarm-robot/install/mobile_robot/lib/python3.12/site-packages/mobile-robot.egg-link (link to .)
+[0.745s] Installing controller_final script to /home/alan/Swarm-robot/install/mobile_robot/lib/mobile_robot
+[0.745s] 
+[0.746s] Installed /home/alan/Swarm-robot/build/mobile_robot
+[0.746s] running symlink_data
+[0.746s] creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index
+[0.746s] creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index
+[0.746s] creating /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index/packages
+[0.746s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/resource/mobile_robot -> /home/alan/Swarm-robot/install/mobile_robot/share/ament_index/resource_index/packages
+[0.746s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/package.xml -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot
+[0.746s] creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/launch
+[0.746s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/launch/gazebo_model.launch.py -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/launch
+[0.746s] creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+[0.746s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/model/robot.xacro -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+[0.746s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/model/robot.gazebo -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/model
+[0.747s] creating /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/parameters
+[0.747s] symbolically linking /home/alan/Swarm-robot/build/mobile_robot/parameters/bridge_parameters.yaml -> /home/alan/Swarm-robot/install/mobile_robot/share/mobile_robot/parameters
+[0.764s] Invoked command in '/home/alan/Swarm-robot/build/mobile_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/alan/Swarm-robot/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alan/Swarm-robot/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/alan/Swarm-robot/build/mobile_robot/build --no-deps symlink_data

@@ -1,0 +1,6 @@
+# Request from helper to source to initiate transfer
+string helper_id
+int32 area_id
+---
+bool accepted
+string reason
